@@ -25,7 +25,7 @@ lazarus-project_4.8.0-0_amd64.deb
 fpc-laz_3.2.2-210709_amd64.deb
 fpc-src_3.2.2-210709_amd64.deb
 ```
-🔗 [linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci](linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci)
+🔗 [Download the installer](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci)
 
 #### Included Packages
 
