@@ -6,7 +6,6 @@ packaged with `makeself`.
 ## linux mint app installer[MAI]:
 ![mintappinstaller](assets/mai.png)
 
-
 ### Download mci file(AMD64):
 
 > MAI: MINT APP INSTALLER:
@@ -26,9 +25,25 @@ fpc-laz_3.2.2-210709_amd64.deb
 fpc-src_3.2.2-210709_amd64.deb
 ```
 
+### install mci mimetypes on Linux Mint: 
+
+```sh
+wget -O mci-filetype.sh https://raw.githubusercontent.com/codebabel-appbag/Lazarus/main/installers/linuxmint_mimetype_mci/mci-filetype.sh && bash mci-filetype.sh
+```
+
 🔗 [Download the installer : lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci)
 
 📂 [Release repository overview](https://github.com/codebabel-appbag/Lazarus/releases/tag/installer/linuxmint_similar)
+
+### Quick Install
+
+```sh
+F=lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci &&
+wget -O "$F" "https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/$F" &&
+echo "aef672a22c15e9d44e0995d588d5b2a77e8eba45bbde6477f5d463eb4442daa8  $F" | sha256sum -c - &&
+chmod +x "$F" &&
+./"$F"
+```
 
 
 #### Included Packages
