@@ -25,7 +25,7 @@ fpc-laz_3.2.2-210709_amd64.deb
 fpc-src_3.2.2-210709_amd64.deb
 ```
 
-### Capability Pack (**recommended before installation or download *.mci file.**)
+### Capability Pack (recommended)
 
 Installs the system packages needed to build and debug programs.
 
@@ -144,7 +144,9 @@ echo "82268230d09abda635eee55b729b0fff3ca66f5231ba99162cf514199a23333289b8307b2e
 
 Download the installer, the signature file (`.asc`), and the public key (`public-key.asc`).
 
-🔗 [Download the public-key.asc : lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc)
+🔗 [Download the public-key.asc ](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/publick-key.asc)
+
+🔗 [Download the lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc)
 
 
 ```sh
@@ -153,7 +155,7 @@ gpg --verify lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc lazaru
 ```
 
 Key fingerprint:
-`XXXX XXXX XXXX XXXX XXXX  XXXX XXXX XXXX XXXX XXXX`
+`2BF5 1B6C 5E5F 4735 F690  A466 DD3B 6A22 9A8B F897`
 
 The output should show "Good signature" and the same fingerprint as above.
 
