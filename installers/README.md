@@ -25,6 +25,14 @@ fpc-laz_3.2.2-210709_amd64.deb
 fpc-src_3.2.2-210709_amd64.deb
 ```
 
+### Capability Pack (recommended)
+
+Installs the system packages needed to build and debug programs.
+
+```sh
+wget -O capability-pack.sh https://raw.githubusercontent.com/codebabel-appbag/Lazarus/main/installers/capability-pack.sh && bash capability-pack.sh
+```
+
 ### install mci mimetypes on Linux Mint: 
 
 ```sh
