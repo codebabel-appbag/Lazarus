@@ -25,7 +25,7 @@ fpc-laz_3.2.2-210709_amd64.deb
 fpc-src_3.2.2-210709_amd64.deb
 ```
 
-### Capability Pack (recommended)
+### Capability Pack (**recommended before installation or download *.mci file.**)
 
 Installs the system packages needed to build and debug programs.
 
