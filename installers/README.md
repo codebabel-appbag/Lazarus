@@ -25,7 +25,7 @@ lazarus-project_4.8.0-0_amd64.deb
 fpc-laz_3.2.2-210709_amd64.deb
 fpc-src_3.2.2-210709_amd64.deb
 ```
-🔗 [Download the installer](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci)
+🔗 [Download the installer : lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci)
 
 #### Included Packages
 
@@ -116,6 +116,9 @@ echo "82268230d09abda635eee55b729b0fff3ca66f5231ba99162cf514199a23333289b8307b2e
 ## Signature Verification (GnuPG)
 
 Download the installer, the signature file (`.asc`), and the public key (`public-key.asc`).
+
+🔗 [Download the public-key.asc : lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc](https://github.com/codebabel-appbag/Lazarus/releases/download/installer/linuxmint_similar/lazarus-4.8.0-0_fpc-laz-src_3.2.2_deb.amd64.cinstall.mci.asc)
+
 
 ```sh
 gpg --import public-key.asc
