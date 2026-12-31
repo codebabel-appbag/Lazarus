@@ -26,7 +26,7 @@ fpc-src_3.2.2-210709_amd64.deb
 ```
 
 ### easy installation guide(Lazarus):
-🔗 [mint app installer/lazarus](https://mai-ecru.vercel.app/catalog/lazarus4800fp322/)
+🔗 [https://mai-ecru.vercel.app/catalog/lazarus4800fp322/](https://mai-ecru.vercel.app/catalog/lazarus4800fp322/)
 
 ### Capability Pack (recommended)
 
